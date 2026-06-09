@@ -1,0 +1,19 @@
+# Dependency directories
+**/node_modules/
+node_modules/
+
+# Environment variables (contains credentials)
+**/.env
+.env
+
+# Compiled output
+**/dist/
+dist/
+
+# Log files
+*.log
+**/*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
